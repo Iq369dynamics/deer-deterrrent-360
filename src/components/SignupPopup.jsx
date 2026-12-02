@@ -368,11 +368,11 @@ export function SignupPopup({ open, onClose }) {
 
             <p className="signup-foot">
               By signing up you agree to our{' '}
-              <a href="https://www.dd360.tech" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.dd360.online" target="_blank" rel="noopener noreferrer">
                 Terms of Service
               </a>{' '}
               and{' '}
-              <a href="https://www.dd360.tech" target="_blank" rel="noopener noreferrer">
+              <a href="/privacy-policy.html" target="_blank" rel="noopener noreferrer">
                 Privacy Policy
               </a>
               . Free first-year coverage offer applies to the Small Vehicles package ($45 value).

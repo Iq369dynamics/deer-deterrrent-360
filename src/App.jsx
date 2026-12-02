@@ -648,6 +648,10 @@ function App() {
             </div>
             <div className="text-center text-sm text-primary-foreground/80 md:text-right">
               <p>Copyright ©2023 Deerdeterrent360. Powered by IQ360DYNAMICS</p>
+              <p className="mt-2 space-x-4">
+                <a href="/privacy-policy.html" className="underline hover:text-primary-foreground">Privacy Policy</a>
+                <a href="/delete-account.html" className="underline hover:text-primary-foreground">Delete Account</a>
+              </p>
             </div>
           </div>
         </div>

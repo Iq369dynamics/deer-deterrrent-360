@@ -3,7 +3,7 @@ import './App.css'
 import { Button } from './components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './components/ui/card'
 import { Badge } from './components/ui/badge'
-import { Play, Pause, Volume2, VolumeX, Maximize } from 'lucide-react'
+import { Play, Pause, Volume2, VolumeX, Maximize, Youtube } from 'lucide-react'
 import dd360Logo from './assets/dd360-logo-mark.png'
 import heroImage from './assets/hero-image3.jpeg'
 import appScreens from './assets/app-screens3.png'
@@ -13,6 +13,7 @@ import deerCrossingSign from './assets/deer-crossing-sign.jpg'
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.deerdeterrent360.app'
 const WEB_APP_URL = 'https://deer-deterrent-360-6f6bb986.base44.app'
 const SUPPORT_EMAIL = 'iq369dynamics@proton.me'
+const YOUTUBE_URL = 'https://www.youtube.com/@dd360-w7c'
 
 const PATCHES = [
   {
@@ -171,6 +172,16 @@ function App() {
               <div className="flex flex-wrap items-center gap-3">
                 <a href={PLAY_URL} target="_blank" rel="noopener noreferrer" className="transform hover:scale-105 transition-transform duration-200">
                   <img src="/google-play-badge.png" alt="Get it on Google Play" className="h-14 w-auto" />
+                </a>
+                <a
+                  href={YOUTUBE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Watch Deer Deterrent 360 on YouTube"
+                  className="flex h-14 items-center gap-2 rounded-lg bg-[#FF0000] px-5 text-lg font-black uppercase tracking-wide text-white shadow-lg hover:bg-[#CC0000] transition-colors"
+                >
+                  <Youtube className="h-7 w-7" />
+                  YouTube
                 </a>
                 <Button asChild size="lg">
                   <a href="#packages">Boost with a Patch</a>

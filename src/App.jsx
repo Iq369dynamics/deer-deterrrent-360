@@ -58,7 +58,7 @@ const FAQS = [
   },
   {
     q: 'How much does it cost?',
-    a: 'The app subscription is $1.99 a month. Patches are a one-time $45, $65 or $85 depending on vehicle size, plus standard shipping.',
+    a: 'The app subscription is $1.99 a month. Patches are a one-time $45, $65 or $85 depending on vehicle size, with free shipping worldwide.',
   },
   {
     q: 'Which patch do I need?',
@@ -204,7 +204,7 @@ function App() {
                 </a>
               </div>
               <p className="text-sm text-muted-foreground">
-                App protection $1.99/month · Patches from $45 · 3-year patch warranty · 90-day returns
+                App protection $1.99/month · Patches from $45 · Free worldwide shipping · 3-year patch warranty · 90-day returns
               </p>
             </div>
             <div className="lg:w-1/2 flex justify-center">
@@ -413,7 +413,7 @@ function App() {
           </div>
 
           <p className="text-center text-sm text-muted-foreground mt-8">
-            Prices in USD. Standard shipping calculated at checkout. 90-day returns · 3-year warranty. See{' '}
+            Prices in USD. Free shipping worldwide. 90-day returns · 3-year warranty. See{' '}
             <a href="/terms.html" className="underline">Terms</a>.
           </p>
         </div>
